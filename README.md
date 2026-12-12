@@ -9,7 +9,6 @@ $ cat status.txt
 open to roles in Germany (on-site) or remote
 ```
 
-[![Website](https://img.shields.io/badge/CV%20website-maksim--chmel.github.io-0969da?style=flat-square&logo=githubpages&logoColor=white)](https://maksim-chmel.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-maksym--chmel-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maksym-chmel/)
 [![Email](https://img.shields.io/badge/email-chmelmwork%40gmail.com-1f2328?style=flat-square&logo=gmail&logoColor=white)](mailto:chmelmwork@gmail.com)
 
